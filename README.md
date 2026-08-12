@@ -208,4 +208,4 @@ css/style.css
 image/mits-logo.png
 ```
 
-Then your repository will be clean and easy for someone else to understand.
+
